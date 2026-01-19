@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I’m Amjad Ullah 👋
 
-<!--
-**amjiofficial/amjiofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Engineer at **Kompass Technologies Private Limited**  
+I design and build production-ready digital platforms with a strong focus on
+clarity, scalability, and long-term maintainability.
 
-Here are some ideas to get you started:
+## What I work on
+- End-to-end product engineering (backend, frontend, cloud)
+- System design and structured data platforms
+- Internal tools and commercial-grade products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Backend:** Go (Golang)
+- **Frontend:** Next.js, TypeScript
+- **Cloud:** Google Cloud Platform
+- **Architecture:** Modular systems, API-first design
+
+## Current Focus
+- Building and scaling real-world products
+- Improving reliability, performance, and developer experience
+
+> I value clean architecture, calm systems, and software that earns trust.
